@@ -1,0 +1,60 @@
+12-04 02:13:28.907  1643  1687 W PackageManager: Unknown permission android.permission.RUN_INSTRUMENTATION in package org.chromium.webview_shell
+12-04 02:13:28.907  1643  1687 W PackageManager: Unknown permission com.google.android.gallery3d.permission.PICASA_STORE in package com.google.android.apps.photos
+12-04 02:13:28.907  1643  1687 W PackageManager: Not granting permission android.permission.WRITE_MEDIA_STORAGE to package com.google.android.apps.photos (protectionLevel=18 flags=0x38d8be45)
+12-04 02:13:28.907  1643  1687 W PackageManager: Unknown permission com.google.android.gm.exchange.BIND in package com.google.android.calendar
+12-04 02:13:28.907  1643  1687 W PackageManager: Not granting permission android.permission.CONTROL_KEYGUARD to package com.google.android.gsf.login (protectionLevel=2 flags=0x30c8be45)
+12-04 02:13:28.907  1643  1687 W PackageManager: Unknown permission com.android.vending.billing.BILLING_ACCOUNT_SERVICE in package com.google.android.gsf.login
+12-04 02:13:28.907  1643  1687 W PackageManager: Unknown permission com.android.vending.billing.ADD_CREDIT_CARD in package com.google.android.gsf.login
+12-04 02:13:28.908  1643  1687 W PackageManager: Unknown permission com.android.vending.billing.IBillingAccountService.BIND2 in package com.google.android.gsf.login
+12-04 02:13:28.908  1643  1687 W PackageManager: Unknown permission com.android.vending.TOS_ACKED in package com.google.android.gsf.login
+12-04 02:13:28.908  1643  1687 W PackageManager: Unknown permission com.android.launcher.permission.READ_SETTINGS in package com.android.settings
+12-04 02:13:28.908  1643  1687 W PackageManager: Unknown permission com.android.launcher.permission.WRITE_SETTINGS in package com.android.settings
+12-04 02:13:28.908  1643  1687 W PackageManager: Not granting permission android.permission.REGISTER_CONNECTION_MANAGER to package com.google.android.talk (protectionLevel=18 flags=0x30c9be45)
+12-04 02:13:28.908  1643  1687 W PackageManager: Unknown permission com.android.smspush.WAPPUSH_MANAGER_BIND in package com.android.phone
+12-04 02:13:28.908  1643  1687 W PackageManager: Not granting permission android.permission.BIND_APPWIDGET to package com.android.widgetpreview (protectionLevel=18 flags=0x3808be44)
+12-04 02:13:30.304  1643  1643 W PackageManager: No disk maintenance in 1796350410304; running immediately
+12-04 02:13:33.224  1643  1664 V PackageManager: reconcileAppsData for null u0 0x2
+12-04 02:13:33.239  1643  1664 V PackageManager: reconcileAppsData finished 98 packages; restoreconNeeded was false
+12-04 02:13:33.652  2164  2164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-04 02:13:33.668  2164  2164 D AndroidRuntime: CheckJNI is OFF
+12-04 02:13:33.727  2164  2164 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-04 02:13:33.881  2164  2164 D AndroidRuntime: Shutting down VM
+12-04 02:13:34.016  1643  2221 I PackageManager: Replacing preferred activity com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-04 02:13:34.016  1643  2221 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-04 02:13:34.016  1643  2221 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-04 02:13:34.016  1643  2221 I PackageManager:   Scheme: "sms"
+12-04 02:13:34.016  1643  2221 I PackageManager:   AutoVerify=false
+12-04 02:13:34.016  1643  2303 I PackageManager: Replacing preferred activity com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-04 02:13:34.016  1643  2303 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-04 02:13:34.016  1643  2303 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-04 02:13:34.016  1643  2303 I PackageManager:   Scheme: "smsto"
+12-04 02:13:34.016  1643  2303 I PackageManager:   AutoVerify=false
+12-04 02:13:34.016  1643  2277 I PackageManager: Replacing preferred activity com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-04 02:13:34.016  1643  2277 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-04 02:13:34.016  1643  2277 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-04 02:13:34.016  1643  2277 I PackageManager:   Scheme: "mms"
+12-04 02:13:34.016  1643  2277 I PackageManager:   AutoVerify=false
+12-04 02:13:34.017  1643  2221 I PackageManager: Replacing preferred activity com.google.android.apps.messaging/.ui.conversation.LaunchConversationActivity for user 0:
+12-04 02:13:34.017  1643  2221 I PackageManager:   Action: "android.intent.action.SENDTO"
+12-04 02:13:34.017  1643  2221 I PackageManager:   Category: "android.intent.category.DEFAULT"
+12-04 02:13:34.017  1643  2221 I PackageManager:   Scheme: "mmsto"
+12-04 02:13:34.017  1643  2221 I PackageManager:   AutoVerify=false
+12-04 02:13:34.265  2374  2374 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-04 02:13:34.269  2374  2374 D AndroidRuntime: CheckJNI is OFF
+12-04 02:13:34.397  2374  2374 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-04 02:13:34.400  2374  2374 D AndroidRuntime: Shutting down VM
+12-04 02:13:34.421  2374  2488 I AndroidRuntime: NOTE: attach of thread 'Binder:2374_1' failed
+12-04 02:13:34.668  2495  2495 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-04 02:13:34.669  2495  2495 D AndroidRuntime: CheckJNI is OFF
+12-04 02:13:34.710  2495  2495 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-04 02:13:34.714  2495  2495 D AndroidRuntime: Shutting down VM
+12-04 02:13:34.733  2495  2547 I AndroidRuntime: NOTE: attach of thread 'Binder:2495_1' failed
+12-04 02:13:34.912  2554  2554 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-04 02:13:34.913  2554  2554 D AndroidRuntime: CheckJNI is OFF
+12-04 02:13:34.949  2554  2554 D AndroidRuntime: Calling main entry com.android.commands.settings.SettingsCmd
+12-04 02:13:34.961  2554  2554 D AndroidRuntime: Shutting down VM
+12-04 02:14:55.696  1643  1669 I PackageManager.DexOptimizer: Running dexopt (dex2oat) on: /data/app/vmdl1618862018.tmp/base.apk pkg=br.lagnarok.rosurvivors isa=x86_64 vmSafeMode=false debuggable=false target-filter=interpret-only oatDir = /data/app/vmdl1618862018.tmp/oat sharedLibraries=null
+12-04 02:14:56.009  4192  4192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-04 02:14:56.021  4192  4192 D AndroidRuntime: CheckJNI is OFF
+12-04 02:14:56.059  4192  4192 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-04 02:14:56.562  4192  4192 D AndroidRuntime: Shutting down VM
