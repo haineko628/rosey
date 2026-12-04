@@ -1,0 +1,19 @@
+10
+Filesystem     1K-blocks   Used Available Use% Mounted on
+/dev/block/vdc   6094400 152424   5799764   3% /data
+Serving...
+Performing Incremental Install
+Unknown command: install-incremental
+Performing Streamed Install
+Success
+codigo=0
+Starting: Intent { cmp=br.lagnarok.rosurvivors/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: br.lagnarok.rosurvivors/.MainActivity
+TotalTime: 1256
+WaitTime: 1265
+Complete
+    mResumedActivity: ActivityRecord{1a12fcc u0 br.lagnarok.rosurvivors/.MainActivity t6}
+ ResumedActivity:ActivityRecord{1a12fcc u0 br.lagnarok.rosurvivors/.MainActivity t6}
+  ResumedActivity: ActivityRecord{1a12fcc u0 br.lagnarok.rosurvivors/.MainActivity t6}
