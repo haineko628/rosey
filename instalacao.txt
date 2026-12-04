@@ -1,0 +1,16 @@
+6.0
+Filesystem               Size     Used     Free   Blksize
+/data                    3.9G   228.1M     3.7G   4096
+obj-completo/completo.apk: 1 file pushed, 0 skipped. 270.7 MB/s (273111170 bytes in 0.962s)
+Performing Push Install
+	pkg: /data/local/tmp/completo.apk
+Success
+codigo=0
+Starting: Intent { cmp=br.lagnarok.rosurvivors/.MainActivity }
+Status: ok
+Activity: br.lagnarok.rosurvivors/.MainActivity
+ThisTime: 503
+TotalTime: 503
+WaitTime: 572
+Complete
+    mResumedActivity: ActivityRecord{adf516b u0 br.lagnarok.rosurvivors/.MainActivity t4}
